@@ -22,7 +22,7 @@ Each workflow is written in WDL and is accompanied by a JSON file with default w
 
 Some tasks use public Docker images on DockerHub, but most are custom images built by us. Their Dockerfiles can be found either alongside the WDL (e.g. `workflows/quantify_sr_rna/salmon.Dockerfile`) or in the `workflows/common` folder if the image is shared by multiple workflows (e.g. `workflows/common/star_arriba.Dockerfile`). 
 
-For latency reasons (and because our container registry is private and on Google Cloud) we recommend building your own images from these Dockerfiles and pushing them to [Elastic Container Registry](https://docs.aws.amazon.com/ecr) in the AWS region where you run HealthOmics workflows. Then, the `docker_image` and `docker_image_hash_or_tag` task inputs can be updated to refer to your image URLs in ECR.
+For latency reasons (and because our container registry is private and on Google Cloud) we recommend building your own images from these Dockerfiles and pushing them to [Elastic Container Registry](https://docs.aws.amazon.com/ecr) in the AWS region where you run HealthOmics workflows. Then, the `docker_image` and `docker_image_hash_or_tag` task inputs can be overridden to refer to your image URLs in ECR.
 
 See the [HealthOmics container images docs](https://docs.aws.amazon.com/omics/latest/dev/workflows-ecr.html) for more information on where your workflow's images can be stored.
 
