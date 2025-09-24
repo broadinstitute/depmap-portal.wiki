@@ -31,4 +31,4 @@ In addtion to WDL, you can run your own private HealthOmics workflows written in
 
 ## Nextflow
 
-Running Nextflow workflows is also supported in AWS with AWS Batch as the execution backend. See the [Nextflow AWS docs] for instructions. Verified Nextflow workflows for analyzing this data can be found at [nf-core](https://nf-co.re/).
+Running Nextflow workflows is also supported in AWS with AWS Batch as the execution backend. See the [Nextflow AWS docs](https://www.nextflow.io/docs/edge/aws.html) for instructions or read [Seqera's tutorial](https://seqera.io/blog/nextflow-and-aws-batch-inside-the-integration-part-1-of-3/). Verified Nextflow workflows for analyzing omics data can be found at [nf-core](https://nf-co.re/).
